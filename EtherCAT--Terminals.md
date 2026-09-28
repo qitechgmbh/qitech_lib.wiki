@@ -8,7 +8,7 @@ Using the Beckhoff EL1002 (2-Channel Digital Input) as an example, this guide wa
 Every device requires a main struct that holds its mapped PDO data and internal tracking state (like is_used). Derive EthercatDevice using the procedural macro to hook it into the master abstraction layer.
 Rust
 
-```
+```rust
 #[derive(Clone, EthercatDevice)]
 pub struct EL1002 {
     pub txpdo: EL1002TxPdo,
@@ -39,7 +39,7 @@ impl NewEthercatDevice for EL1002 {
 Define the TX or RX PDO structs using the TxPdo derive macro. Use #[pdo_object_index(...)] attributes to map fields directly to their corresponding Object Dictionary indexes (e.g., 0x1A00 for channel 1).
 Rust
 
-```
+```rust
 #[derive(Debug, Clone, TxPdo)]
 pub struct EL1002TxPdo {
     #[pdo_object_index(0x1A00)]
@@ -64,7 +64,7 @@ Because the library decouples hardware from hardcoded master code, you implement
 Rust
 
 
-```
+```rust
 impl DigitalInputDevice for EL1002 {
     fn get_input(&self, port: usize) -> Result<bool, anyhow::Error> {
         let error = anyhow::anyhow!(
@@ -94,7 +94,7 @@ impl DigitalInputDevice for EL1002 {
 To make referencing ports clean in user machine logic, provide a port enum and a predefined PDO configuration assignment handler.
 Rust
 
-```
+```rust
 #[derive(Debug, Clone, Copy)]
 pub enum EL1002Port {
     DI1,
