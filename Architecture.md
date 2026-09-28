@@ -1,4 +1,4 @@
-# Architecture
+# Introduction
 
 This Library supplies an Abstraction Layer over EtherCAT Masters (only ethercrab right now), to make it less of a pain to run an EtherCAT Master alongside your machine logic. There are also tweaks to achieve realtime-latency on PREEMPT_RT Linux and a lot of Struct definitions and functions for logic.
 
