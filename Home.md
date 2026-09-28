@@ -2,7 +2,6 @@
     *   [Overview](Home)
     *   [Architecture](Core-Concepts)
 *   **Getting Started**
-    *   [Installation](Installation)
     *   [Real-Time Setup (PREEMPT_RT)](Real-Time-Setup)
 *   **User Guide**
     *   [Buffer Management](Buffer-Management)
