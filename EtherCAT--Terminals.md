@@ -5,8 +5,8 @@ To add a new hardware terminal (such as a digital input/output module or special
 Using the Beckhoff EL1002 (2-Channel Digital Input) as an example, this guide walks through the standard implementation pattern.
 ## Step 1: Define the Device Struct & Macros
 
-Every device requires a main struct that holds its mapped PDO data and internal tracking state (like is_used). Derive EthercatDevice using the procedural macro to hook it into the master abstraction layer.
-Rust
+Every device requires a main struct that holds its mapped PDO data and internal tracking state. Derive EthercatDevice using the procedural macro to get access to automatically generated input() and output(), which are the functions that read and write the Buffer.
+
 
 ```rust
 #[derive(Clone, EthercatDevice)]
@@ -14,9 +14,6 @@ pub struct EL1002 {
     pub txpdo: EL1002TxPdo,
     is_used: bool,
 }
-
-// Implement base processing and formatting traits
-impl EthercatDeviceProcessing for EL1002 {}
 
 impl std::fmt::Debug for EL1002 {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
@@ -32,6 +29,7 @@ impl NewEthercatDevice for EL1002 {
         }
     }
 }
+
 ```
 
 ## Step 2: Map the Process Data Objects (PDOs)
