@@ -37,7 +37,11 @@ impl NewEthercatDevice for EL1002 {
 ## Step 2: Map the Process Data Objects (PDOs)
 
 Define the TX or RX PDO structs using the TxPdo derive macro. Use #[pdo_object_index(...)] attributes to map fields directly to their corresponding Object Dictionary indexes (e.g., 0x1A00 for channel 1).
-Rust
+
+The Rx/TxPdo derive generates code for PDO-Assignment for each terminal and should be used.
+Alternatively you can always not use our derives, but it makes it significantly easier to write.
+
+In the struct you would map every Pdo-object with a pdo_object_index tag and then choose
 
 ```rust
 #[derive(Debug, Clone, TxPdo)]
