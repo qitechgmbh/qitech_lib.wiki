@@ -131,6 +131,6 @@ impl PredefinedPdoAssignment<EL1002TxPdo, ()> for EL1002PredefinedPdoAssignment 
 }
 ```
 Checklist for New Devices:
-    [ ] Implement NewEthercatDevice & EthercatDeviceProcessing
-    [ ] Define TxPdo/RxPdo structs with correct #[pdo_object_index] attributes
-    [ ] (optional) Implement the corresponding functional traits (e.g., DigitalInputDevice, AnalogInputDevice, etc.)
+- [ ] Implement NewEthercatDevice & EthercatDeviceProcessing
+- [ ] Define TxPdo/RxPdo structs with correct #[pdo_object_index] attributes
+- [ ] (optional) Implement the corresponding functional traits (e.g., DigitalInputDevice, AnalogInputDevice, etc.)
