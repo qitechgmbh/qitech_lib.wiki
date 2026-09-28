@@ -1,6 +1,6 @@
 *   **Home**
     *   [Overview](Home)
-    *   [Architecture](Core-Concepts)
+    *   [Architecture](Architecture)
 *   **Getting Started**
     *   [Real-Time Setup (PREEMPT_RT)](Real-Time-Setup)
 *   **User Guide**
