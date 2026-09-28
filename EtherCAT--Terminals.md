@@ -96,7 +96,7 @@ impl DigitalInputDevice for EL1002 {
 ## Step 4: Define Port Mappings & Predefined Assignments
 
 To make referencing ports clean in user machine logic, provide a port enum and a predefined PDO configuration assignment handler.
-Rust
+Make one struct for each PDO-Mapping eg: 22ByteTxPdo, 44ByteTxPdo and then you can choose the one you need in code.
 
 ```rust
 #[derive(Debug, Clone, Copy)]
