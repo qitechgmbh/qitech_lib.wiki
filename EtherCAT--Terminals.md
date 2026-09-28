@@ -58,7 +58,7 @@ impl Default for EL1002TxPdo {
 }
 ```
 
-# Step 3: Implement Terminal-Specific Traits (e.g., DigitalInputDevice)
+## Step 3: Implement Terminal-Specific Traits (e.g., DigitalInputDevice)
 
 Because the library decouples hardware from hardcoded master code, you implement specific interface traits (like DigitalInputDevice) so your machine logic can interact with the buffers generically.
 Rust
