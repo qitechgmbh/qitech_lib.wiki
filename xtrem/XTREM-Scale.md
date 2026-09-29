@@ -1,7 +1,3 @@
-# XTREM scale driver
-
-[Home](Home) › [XTREM](XTREM) › Scale driver
-
 `XtremScale` is the driver for one XTREM weighing module. It implements `XtremDevice`, a polling
 contract meant for a synchronous control loop.
 
