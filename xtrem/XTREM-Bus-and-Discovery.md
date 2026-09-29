@@ -1,7 +1,3 @@
-# XTREM bus and discovery
-
-[Home](Home) › [XTREM](XTREM) › Bus and discovery
-
 This page covers `xtrem::transport` (the shared UDP socket) and `xtrem::discovery` (finding modules and
 assigning device IDs).
 
