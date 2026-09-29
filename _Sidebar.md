@@ -9,7 +9,7 @@
 - [Writing device drivers](Device-Drivers)
 - [Derive macros](Derive-Macros)
 
-**Devices**
+**EtherCAT Devices**
 - [EL4732](EL4732)
 - [EL6021](EL6021)
 - [EL70x1 steppers](EL70x1-Steppers)
