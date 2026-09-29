@@ -1,6 +1,6 @@
 # Writing device drivers
 
-[Home](../Home.md) › [EtherCAT HAL](EtherCAT-HAL.md) › Device Drivers
+[Home](Home) › [EtherCAT HAL](EtherCAT-HAL) › Device Drivers
 
 A device driver turns the raw bytes a terminal occupies in the process image into typed Rust values,
 and turns typed values back into bytes. This page walks through two complete drivers, the
@@ -112,7 +112,7 @@ impl std::fmt::Debug for EL1002 {  write!(f, "EL1002") }
 ```
 
 `#[derive(EthercatDevice)]` relies on field names. The
-[Derive macros](Derive-Macros.md) shows the full expansion of every
+[Derive macros](Derive-Macros) shows the full expansion of every
 derive.
 
 | Field | Effect |
@@ -135,7 +135,7 @@ layer wants:
 
 The derived `input()` and `output()` **do not call these hooks**. An application using a driver that
 overrides them has to call `input_post_process()` after `input()`, and `output_pre_process()` before
-`output()`. The [EL70x1 stepper drivers](devices/EL70x1-Steppers.md#the-processing-hooks-are-required)
+`output()`. The [EL70x1 stepper drivers](EL70x1-Steppers#the-processing-hooks-are-required)
 are an example.
 
 ### 4. The io trait: `DigitalInputDevice`
@@ -228,7 +228,7 @@ impl DigitalOutputDevice for EL2002 {
 
 `set_output` only changes the driver's in-memory state. Nothing goes on the wire until the application
 calls `el2002.output(bits)` on the device's slice of the output buffer and then `send_outputs()` (see
-[application guide §7](Application-Guide.md#7-the-control-loop)).
+[application guide §7](Application-Guide#7-the-control-loop)).
 
 The EL2002 is registered with two revisions:
 
@@ -284,7 +284,7 @@ config structs usually live in `coe.rs` next to the driver, or in `shared_config
    `wago_modules/BOILERPLATE.rs`, which has step-by-step
    instructions. Those modules implement `DynamicEthercatDevice`, because their offsets inside the
    coupler's image are only known at runtime. They are registered in the coupler, not in steps 6–7
-   below. See [WAGO 750](devices/WAGO-750.md#adding-a-new-750-module).
+   below. See [WAGO 750](WAGO-750#adding-a-new-750-module).
 2. **Define the PDO struct(s).** Take the indices, the order and the bit widths from the terminal's
    documentation or ESI file. Reuse PDO objects from `pdo/` where you can. Add a new one with
    `#[derive(PdoObject)] #[pdo_object(bits = N)]` plus a `TxPdoObject` and/or `RxPdoObject` impl.

@@ -1,19 +1,19 @@
-**[Home](Home.md)**
+**[Home](Home)**
 
-- [Development](Development.md)
+- [Development](Development)
 
 **EtherCAT HAL**
-- [Overview](ethercat-hal/EtherCAT-HAL.md)
-- [Architecture](ethercat-hal/Architecture.md)
-- [Application guide](ethercat-hal/Application-Guide.md)
-- [Writing device drivers](ethercat-hal/Device-Drivers.md)
-- [Derive macros](ethercat-hal/Derive-Macros.md)
+- [Overview](EtherCAT-HAL)
+- [Architecture](Architecture)
+- [Application guide](Application-Guide)
+- [Writing device drivers](Device-Drivers)
+- [Derive macros](Derive-Macros)
 
 **Devices**
-- [EL6021](ethercat-hal/devices/EL6021.md)
-- [EL70x1 steppers](ethercat-hal/devices/EL70x1-Steppers.md)
-- [WAGO 750](ethercat-hal/devices/WAGO-750.md)
+- [EL6021](EL6021)
+- [EL70x1 steppers](EL70x1-Steppers)
+- [WAGO 750](WAGO-750)
 
 **Other crates**
-- [Units](Units.md)
+- [Units](Units)
 - XTREM

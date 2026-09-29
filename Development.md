@@ -1,6 +1,6 @@
 # Development
 
-[Home](Home.md) › Development
+[Home](Home) › Development
 
 ## Prerequisites
 
@@ -70,6 +70,6 @@ The pre-commit hook runs `cargo fmt --check`. Put formatting-only commits in
 
 ## Documentation
 
-The wiki lives in `docs/`. Keep [Architecture](ethercat-hal/Architecture.md) and
-[Writing device drivers](ethercat-hal/Device-Drivers.md) in sync when you change controller behaviour
+The wiki lives in `docs/`. Keep [Architecture](Architecture) and
+[Writing device drivers](Device-Drivers) in sync when you change controller behaviour
 or the driver pattern.

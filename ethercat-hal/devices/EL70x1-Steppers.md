@@ -1,6 +1,6 @@
 # EL70x1 stepper motor terminals (EL7031, EL7031-0030, EL7041-0052)
 
-[Home](../../Home.md) › [EtherCAT HAL](../EtherCAT-HAL.md) › Devices › EL70x1 Steppers
+[Home](Home) › [EtherCAT HAL](EtherCAT-HAL) › Devices › EL70x1 Steppers
 
 The three Beckhoff stepper drivers are nearly identical. They share their PDO objects, CoE config
 blocks, velocity scaling and io trait, and differ only in a few extras:

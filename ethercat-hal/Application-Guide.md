@@ -1,10 +1,10 @@
 # Application guide
 
-[Home](../Home.md) › [EtherCAT HAL](EtherCAT-HAL.md) › Application Guide
+[Home](Home) › [EtherCAT HAL](EtherCAT-HAL) › Application Guide
 
 This guide walks through a complete program that reads an **EL1002** (2× digital input) and drives an
 **EL2002** (2× digital output): each output follows its input. Along the way it covers every step a
-real application goes through. [Architecture](Architecture.md) explains the mechanisms behind each
+real application goes through. [Architecture](Architecture) explains the mechanisms behind each
 step.
 
 The examples `el1002_minimal.rs`,
@@ -75,7 +75,7 @@ request queue.
 
 The EL1002 and EL2002 don't need any configuration: their default PDO assignment is already what the
 drivers expect. If you want to write the assignment explicitly, the PDO structs implement
-`coe::Configuration` (derived, see [device drivers](Device-Drivers.md#pdo-assignment-over-coe)):
+`coe::Configuration` (derived, see [device drivers](Device-Drivers#pdo-assignment-over-coe)):
 
 ```rust
 use ethercat_hal::coe::Configuration;
@@ -117,7 +117,7 @@ Always read the subdevice list again after Op. `start_tx`, `end_tx`, `start_rx` 
 computed during the move to Op.
 
 If Op never arrives, check `handle.get_last_transition_failure()`
-([Diagnostics](Architecture.md#diagnostics)).
+([Diagnostics](Architecture#diagnostics)).
 
 ## 6. Bind drivers to subdevices
 

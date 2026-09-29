@@ -1,6 +1,6 @@
 # ethercat_hal
 
-[Home](../Home.md) › EtherCAT HAL
+[Home](Home) › EtherCAT HAL
 
 `ethercat_hal` is a hardware abstraction layer for EtherCAT, built on
 [ethercrab](https://github.com/qitechgmbh/ethercrab-dc) (the QiTech fork, pinned by git revision). It gives
@@ -65,10 +65,10 @@ real-time capabilities. Expect a sudo prompt.
 
 | Document | Read it when you want to… |
 |---|---|
-| [Architecture](Architecture.md) | understand the threads, the state machine, and how data moves between the master and your code |
-| [Application guide](Application-Guide.md) | write a program that brings up a bus, configures terminals, and runs a control loop |
-| [Writing device drivers](Device-Drivers.md) | understand how a driver works (using the EL1002 and EL2002 as examples) or add support for a new terminal |
-| [Derive macros](Derive-Macros.md) (`ethercat_hal_derive`) | look up exactly what `PdoObject`, `TxPdo`, `RxPdo` and `EthercatDevice` require and generate |
+| [Architecture](Architecture) | understand the threads, the state machine, and how data moves between the master and your code |
+| [Application guide](Application-Guide) | write a program that brings up a bus, configures terminals, and runs a control loop |
+| [Writing device drivers](Device-Drivers) | understand how a driver works (using the EL1002 and EL2002 as examples) or add support for a new terminal |
+| [Derive macros](Derive-Macros) (`ethercat_hal_derive`) | look up exactly what `PdoObject`, `TxPdo`, `RxPdo` and `EthercatDevice` require and generate |
 
 ### Device reference
 
@@ -76,9 +76,9 @@ Only some terminals have their own page so far. For the rest, the driver source 
 
 | Terminal | Page |
 |---|---|
-| EL6021 (serial RS422/RS485) | [EL6021](devices/EL6021.md) |
-| EL7031, EL7031-0030, EL7041-0052 (stepper motor) | [EL70x1 steppers](devices/EL70x1-Steppers.md) |
-| WAGO 750-354 coupler + 750 slot modules (750-455, 750-531, 750-554 as examples) | [WAGO 750](devices/WAGO-750.md) |
+| EL6021 (serial RS422/RS485) | [EL6021](EL6021) |
+| EL7031, EL7031-0030, EL7041-0052 (stepper motor) | [EL70x1 steppers](EL70x1-Steppers) |
+| WAGO 750-354 coupler + 750 slot modules (750-455, 750-531, 750-554 as examples) | [WAGO 750](WAGO-750) |
 
 ## Module map
 

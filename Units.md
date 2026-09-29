@@ -1,6 +1,6 @@
 # units
 
-[Home](Home.md) › Units
+[Home](Home) › Units
 
 This crate provides typed physical quantities for the rest of `qitech_lib`. It is a custom
 [`uom`](https://docs.rs/uom) unit system: the seven SI base quantities, a hand-picked set of derived

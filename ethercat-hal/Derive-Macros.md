@@ -1,6 +1,6 @@
 # ethercat_hal_derive
 
-[Home](../Home.md) › [EtherCAT HAL](EtherCAT-HAL.md) › Derive Macros
+[Home](Home) › [EtherCAT HAL](EtherCAT-HAL) › Derive Macros
 
 This crate holds the procedural macros that generate the repetitive parts of `ethercat_hal` device
 drivers: the bit-level PDO (de)serialization, the CoE PDO assignment, and the `EthercatDevice` glue.
@@ -12,7 +12,7 @@ drivers: the bit-level PDO (de)serialization, the CoE PDO assignment, and the `E
 | [`RxPdo`](#txpdo--rxpdo) | a struct listing a terminal's output PDOs | `pdo::RxPdo` + `coe::Configuration` (writes `0x1C12`) |
 | [`EthercatDevice`](#ethercatdevice) | the driver struct | `devices::EthercatDevice` + `devices::EthercatDeviceUsed` |
 
-[Writing device drivers](Device-Drivers.md) shows how these fit into a complete
+[Writing device drivers](Device-Drivers) shows how these fit into a complete
 driver. This page describes exactly what each macro requires and what it expands to.
 
 ## Only usable inside `ethercat_hal`
@@ -162,7 +162,7 @@ Requirements and pitfalls:
   driver struct won't compile.
 - **No offsets.** It always reads and writes from bit 0 of the slice it's given. That is why WAGO
   750 slot modules (which need `tx_bit_offset` / `rx_bit_offset` and a real `set_module`) implement
-  `EthercatDevice` by hand. See [WAGO 750](devices/WAGO-750.md).
+  `EthercatDevice` by hand. See [WAGO 750](WAGO-750).
 
 ## Errors
 
