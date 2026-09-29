@@ -27,4 +27,3 @@ and `xtrem` (so `qitech_lib::ethercat_hal::…` works). `ethercat_hal_derive` is
 | `ethercat_hal_derive` | proc macros that generate PDO (de)serialization and `EthercatDevice` glue | [Derive macros](Derive-Macros) |
 | `units` | typed physical quantities (`Length`, `Velocity`, `Mass`, …) built on `uom` | [Units](Units) |
 | `xtrem` | GRAM XTREM / XTREM-S weighing modules over UDP | [XTREM](XTREM) |
-| `common` | shared helpers: the multi-threaded async runtime, IRQ affinity | none yet |
