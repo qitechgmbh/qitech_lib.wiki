@@ -43,7 +43,7 @@ flowchart LR
   outputs.
 - `join_handle`: the join handle of the state-machine thread.
 
-The HAL keeps its own **single-threaded** tokio runtime for determinism, and blocks on it from the
+The HAL keeps its own **single-threaded** async runtime for determinism, and blocks on it from the
 state-machine thread. This is separate from `common::get_async_runtime()`, which is a multi-threaded
 runtime used by other crates such as `xtrem`.
 
