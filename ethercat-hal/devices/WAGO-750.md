@@ -1,7 +1,3 @@
-# WAGO 750 I/O system (750-354 coupler + slot modules)
-
-[Home](Home) › [EtherCAT HAL](EtherCAT-HAL) › Devices › WAGO 750
-
 WAGO 750 modules work differently from Beckhoff EL terminals. Only the **750-354 EtherCAT fieldbus
 coupler** is an EtherCAT subdevice. The I/O modules plugged in after it sit on WAGO's internal local
 bus: they have no EtherCAT address, don't appear in the subdevice list, and have no identity tuple.
