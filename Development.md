@@ -1,7 +1,3 @@
-# Development
-
-[Home](Home) › Development
-
 ## Prerequisites
 
 - A stable Rust toolchain.
