@@ -16,7 +16,9 @@ serial, and GRAM XTREM scales over UDP.
 
 ## Crates
 
-The root crate (`src/lib.rs`) only re-exports these sibling crates.
+The root crate `qitech_lib` has no code of its own. It re-exports `common`, `ethercat_hal`, `modbus`,
+`units` and `xtrem` (so `qitech_lib::ethercat_hal::…` works). `ethercat_hal_derive` isn't re-exported;
+`ethercat_hal` uses it internally.
 
 | Crate | What it is | Docs |
 |---|---|---|

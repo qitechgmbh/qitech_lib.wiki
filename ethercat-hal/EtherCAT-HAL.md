@@ -77,6 +77,7 @@ Only some terminals have their own page so far. For the rest, the driver source 
 | Terminal | Page |
 |---|---|
 | EL6021 (serial RS422/RS485) | [EL6021](EL6021) |
+| EL4732 (2 × analog output ±10 V, oversampling) | [EL4732](EL4732) |
 | EL7031, EL7031-0030, EL7041-0052 (stepper motor) | [EL70x1 steppers](EL70x1-Steppers) |
 | WAGO 750-354 coupler + 750 slot modules (750-455, 750-531, 750-554 as examples) | [WAGO 750](WAGO-750) |
 

@@ -10,9 +10,9 @@
 - [Derive macros](Derive-Macros)
 
 **Devices**
+- [EL4732](EL4732)
 - [EL6021](EL6021)
 - [EL70x1 steppers](EL70x1-Steppers)
-- [EL4732](EL4732)
 - [WAGO 750](WAGO-750)
 
 **Other crates**
