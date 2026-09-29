@@ -29,25 +29,3 @@ The root crate `qitech_lib` has no code of its own. It re-exports `common`, `eth
 | `xtrem` | GRAM XTREM / XTREM-S weighing modules over UDP | [XTREM](XTREM) |
 | `modbus` | Modbus RTU/TCP devices | none yet; see `modbus/examples/` |
 | `common` | shared helpers: the multi-threaded async runtime, IRQ affinity | none yet |
-
-## All pages
-
-- [Home](Home)
-- [Development](Development)
-- **EtherCAT HAL**
-  - [Overview](EtherCAT-HAL)
-  - [Architecture](Architecture): threads, state machine, process image, diagnostics
-  - [Application guide](Application-Guide): from bus bring-up to the control loop
-  - [Writing device drivers](Device-Drivers): the EL1002/EL2002 walkthrough
-  - [Derive macros](Derive-Macros): what each derive requires and generates
-  - **Devices**
-    - [EL4732](EL4732): 2 × analog output ±10 V with oversampling
-    - [EL6021](EL6021): serial RS422/RS485
-    - [EL70x1 steppers](EL70x1-Steppers): EL7031, EL7031-0030, EL7041-0052
-    - [WAGO 750](WAGO-750): 750-354 coupler and slot modules
-- [Units](Units)
-- **XTREM**
-  - [Overview](XTREM): layers, quick start, examples, tests
-  - [XTREM protocol](XTREM-Protocol): frame format, registers, payload decoding
-  - [XTREM bus and discovery](XTREM-Bus-and-Discovery): the shared UDP socket, discovery, device IDs
-  - [XTREM scale driver](XTREM-Scale): `XtremScale` polling, streaming, tare and zero
