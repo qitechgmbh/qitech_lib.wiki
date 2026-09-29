@@ -1,7 +1,3 @@
-# Application guide
-
-[Home](Home) › [EtherCAT HAL](EtherCAT-HAL) › Application Guide
-
 This guide walks through a complete program that reads an **EL1002** (2× digital input) and drives an
 **EL2002** (2× digital output): each output follows its input. Along the way it covers every step a
 real application goes through. [Architecture](Architecture) explains the mechanisms behind each
