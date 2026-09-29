@@ -15,6 +15,11 @@
 - [EL70x1 steppers](EL70x1-Steppers)
 - [WAGO 750](WAGO-750)
 
+**XTREM**
+- [Overview](XTREM)
+- [Protocol](XTREM-Protocol)
+- [Bus and discovery](XTREM-Bus-and-Discovery)
+- [Scale driver](XTREM-Scale)
+
 **Other crates**
 - [Units](Units)
-- XTREM
