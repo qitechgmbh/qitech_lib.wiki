@@ -1,7 +1,3 @@
-# Writing device drivers
-
-[Home](Home) › [EtherCAT HAL](EtherCAT-HAL) › Device Drivers
-
 A device driver turns the raw bytes a terminal occupies in the process image into typed Rust values,
 and turns typed values back into bytes. This page walks through two complete drivers, the
 EL1002 (2-channel digital input) and the
