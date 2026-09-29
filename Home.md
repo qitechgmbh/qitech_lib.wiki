@@ -38,6 +38,7 @@ The root crate (`src/lib.rs`) only re-exports these sibling crates.
   - [Writing device drivers](Device-Drivers): the EL1002/EL2002 walkthrough
   - [Derive macros](Derive-Macros): what each derive requires and generates
   - **Devices**
+    - [EL4732](EL4732): 2 × analog output ±10 V with oversampling
     - [EL6021](EL6021): serial RS422/RS485
     - [EL70x1 steppers](EL70x1-Steppers): EL7031, EL7031-0030, EL7041-0052
     - [WAGO 750](WAGO-750): 750-354 coupler and slot modules
