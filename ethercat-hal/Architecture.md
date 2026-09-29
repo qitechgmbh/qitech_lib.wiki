@@ -1,7 +1,3 @@
-# Architecture
-
-[Home](Home) › [EtherCAT HAL](EtherCAT-HAL) › Architecture
-
 This page explains what runs where in `ethercat_hal`, and how data and commands cross between the
 master and your application.
 
