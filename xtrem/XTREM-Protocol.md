@@ -1,7 +1,3 @@
-# XTREM protocol
-
-[Home](Home) › [XTREM](XTREM) › Protocol
-
 This page covers the `xtrem::protocol` module: the wire format and how register payloads are decoded.
 The module is pure: no sockets and no timers. Section numbers (§) refer to the XTREM protocol
 specification v3.007.
