@@ -1,7 +1,7 @@
 # qitech_lib wiki
 
-`qitech_lib` is a set of Rust building blocks for industrial machines: EtherCAT, Modbus RTU/TCP,
-serial, and GRAM XTREM scales over UDP.
+`qitech_lib` is a set of Rust building blocks for industrial machines: EtherCAT, serial, and GRAM
+XTREM scales over UDP.
 
 > The API is not stable yet and may change drastically. If you want to avoid refactoring, wait for
 > the first "stable" release.
@@ -17,8 +17,8 @@ serial, and GRAM XTREM scales over UDP.
 
 ## Crates
 
-The root crate `qitech_lib` has no code of its own. It re-exports `common`, `ethercat_hal`, `modbus`,
-`units` and `xtrem` (so `qitech_lib::ethercat_hal::…` works). `ethercat_hal_derive` isn't re-exported;
+The root crate `qitech_lib` has no code of its own. It re-exports `common`, `ethercat_hal`, `units`
+and `xtrem` (so `qitech_lib::ethercat_hal::…` works). `ethercat_hal_derive` isn't re-exported;
 `ethercat_hal` uses it internally.
 
 | Crate | What it is | Docs |
@@ -27,5 +27,4 @@ The root crate `qitech_lib` has no code of its own. It re-exports `common`, `eth
 | `ethercat_hal_derive` | proc macros that generate PDO (de)serialization and `EthercatDevice` glue | [Derive macros](Derive-Macros) |
 | `units` | typed physical quantities (`Length`, `Velocity`, `Mass`, …) built on `uom` | [Units](Units) |
 | `xtrem` | GRAM XTREM / XTREM-S weighing modules over UDP | [XTREM](XTREM) |
-| `modbus` | Modbus RTU/TCP devices | none yet; see `modbus/examples/` |
 | `common` | shared helpers: the multi-threaded async runtime, IRQ affinity | none yet |

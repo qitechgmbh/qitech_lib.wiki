@@ -12,8 +12,7 @@ pub trait XtremDevice {
 }
 ```
 
-It has the same shape as `modbus::ModbusDevice` on purpose, so a machine's tick drives both kinds of
-device the same way. Call both methods once per tick. **Neither one blocks.**
+Call both methods once per tick. **Neither one blocks.**
 
 - **`send_next_request`** sends at most one request. It does nothing while a request is still waiting
   for an answer; requests aren't pipelined.

@@ -1,11 +1,10 @@
 ## Prerequisites
 
 - A stable Rust toolchain.
-- `libudev-dev` (`sudo apt-get install libudev-dev`). `modbus` uses `tokio-serial`, which needs it.
 
 ## Not a Cargo workspace
 
-The subcrates (`ethercat_hal`, `ethercat_hal_derive`, `modbus`, `xtrem`, `units`, `common`) are plain
+The subcrates (`ethercat_hal`, `ethercat_hal_derive`, `xtrem`, `units`, `common`) are plain
 path dependencies of the root crate. Each one has its own `Cargo.lock` and `target/`. That means
 `cargo test -p <crate>` from the root fails with "not a member of the workspace". Run cargo inside the
 crate's directory instead.
@@ -35,7 +34,7 @@ argument:
 cargo run --example el2004_minimal -- eth0
 ```
 
-`modbus/examples/` and `xtrem/examples/` hold the examples for those crates.
+`xtrem/examples/` holds the XTREM examples.
 
 ### Why `cargo run` asks for sudo
 
