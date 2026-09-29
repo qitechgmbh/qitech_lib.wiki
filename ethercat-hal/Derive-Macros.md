@@ -1,7 +1,3 @@
-# ethercat_hal_derive
-
-[Home](Home) › [EtherCAT HAL](EtherCAT-HAL) › Derive Macros
-
 This crate holds the procedural macros that generate the repetitive parts of `ethercat_hal` device
 drivers: the bit-level PDO (de)serialization, the CoE PDO assignment, and the `EthercatDevice` glue.
 
