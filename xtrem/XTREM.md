@@ -1,7 +1,3 @@
-# XTREM
-
-[Home](Home) › XTREM
-
 The `xtrem` crate talks to **GRAM XTREM / XTREM-S** weighing modules over UDP. It implements
 protocol version 3.007.
 
