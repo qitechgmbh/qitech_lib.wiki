@@ -1,7 +1,3 @@
-# ethercat_hal
-
-[Home](Home) › EtherCAT HAL
-
 `ethercat_hal` is a hardware abstraction layer for EtherCAT, built on
 [ethercrab](https://github.com/qitechgmbh/ethercrab-dc) (the QiTech fork, pinned by git revision). It gives
 you three things:
